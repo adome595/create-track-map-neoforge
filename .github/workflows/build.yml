@@ -1,0 +1,48 @@
+name: build
+on:
+  release:
+    types: [published]
+
+jobs:
+  changelog:
+    runs-on: ubuntu-latest
+    name: Update changelog
+
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+      - name: Upload changelog
+        uses: softprops/action-gh-release@v2
+        with:
+          body_path: CHANGELOG.md
+
+  build:
+    runs-on: ubuntu-latest
+    name: neoforge 1.21.1
+
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Setup Java 21
+        uses: actions/setup-java@v4
+        with:
+          distribution: temurin
+          java-version: 21
+
+      - name: Build
+        run: |
+          chmod +x ./gradlew
+          ./gradlew build
+
+      - name: Upload release artifacts
+        uses: softprops/action-gh-release@v2
+        with:
+          files: |
+            build/libs/*-neoforge.jar
+
+      - name: Upload release artifacts to Modrinth
+        run: |
+          ./gradlew modrinth
+        env:
+          MODRINTH_TOKEN: ${{ secrets.MODRINTH_TOKEN }}
