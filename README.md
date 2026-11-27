@@ -20,9 +20,9 @@ Create Track Map (CTM) is a multi-loader mod that displays a track map of Create
 
 CTM is available for [download on Modrinth](https://modrinth.com/mod/create-track-map-port). **Please make sure you download the correct version for your loader, Minecraft version, and Create version.** Below is the compatibility chart for Create versions:
 
-| **Version** | CTM 2+||
+| **Version** | CTM 2+ |
 |:---:|:---:|
-| **Create 6.0.x+** |✅|
+| **Create 6.0.x+** | ✅ |
 
 
 ## Installation
