@@ -3,6 +3,8 @@
 ![Create Track Map](https://raw.githubusercontent.com/gist/jenchanws/44291eb9435be4fc46be1b8661ae4406/raw/b545411b55a9b18bb42c58dcf22f909d2c404498/ctm.svg)
 
 <!-- modrinth_exclude.end -->
+# Support me and Bisect Hosting
+[![support](https://raw.githubusercontent.com/adome595/create-track-map-neoforge/13240157d569baa70eff1258e860dc7ab362a257/bisect.png)](https://url-shortener.curseforge.com/GMBhU)
 
 # Create Track Map
 [![Requires Kotlin for Forge](https://raw.githubusercontent.com/gist/jenchanws/842eee8428e1e0aec20de4594878156a/raw/522a26e2c91cbafab79ddbbc6d942f1720249a8c/forge-kotlin.svg)](https://modrinth.com/mod/kotlin-for-forge)
