@@ -1,1 +1,2 @@
-- Ported to Minecraft 1.21.1 on NeoForge 21.1+ with Create 6.0+.
+- added Available For NeoForge Badge
+- Changed READEME.MD to include the badge
